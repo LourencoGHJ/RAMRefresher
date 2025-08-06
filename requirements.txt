@@ -1,0 +1,7 @@
+psutil==5.9.8
+customtkinter==5.2.2
+pillow==10.1.0
+plyer==2.1.0
+pystray==0.19.5
+configparser==6.0.0
+schedule==1.2.0
